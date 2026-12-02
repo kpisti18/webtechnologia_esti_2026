@@ -1,0 +1,21 @@
+/* Ide írd az elrendezés szabályait. */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 390px) {
+    ul {
+        flex-direction: column;
+    }
+}
