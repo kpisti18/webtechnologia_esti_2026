@@ -1,0 +1,56 @@
+.racs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.ut {
+    grid-column: 1 / span 2;
+    grid-row: span 2;
+}
+
+.lista {
+    grid-column: 4;
+    grid-row: 1 / span 2;
+}
+
+.pont {
+    grid-column: span 2;
+}
+
+.jegy {
+    grid-column: span 2
+}
+
+@media (max-width: 900px) {
+    .racs {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ut {
+        grid-row: auto;
+    }
+
+    .lista {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .pont {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .racs {
+        grid-template-columns: 1fr;
+    }
+
+    .ut {
+        grid-column: auto;
+    }
+
+    .jegy {
+        grid-column: auto;
+    }
+}

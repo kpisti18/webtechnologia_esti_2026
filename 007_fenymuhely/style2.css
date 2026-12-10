@@ -1,0 +1,58 @@
+.foto {
+    grid-area: foto;
+}
+
+.ido {
+    grid-area: ido;
+}
+
+.eszkoz {
+    grid-area: eszkoz;
+}
+
+.otlet {
+    grid-area: otlet;
+}
+
+.terem {
+    grid-area: terem;
+}
+
+.racs {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: minmax(100px, auto);
+
+    grid-template-areas:
+        "foto foto ido"
+        "foto foto eszkoz"
+        "otlet otlet terem"
+    ;
+}
+
+@media (max-width: 900px) {
+    .racs {
+        grid-template-columns: repeat(2, 1fr);
+
+        grid-template-areas:
+            "foto foto"
+            "ido eszkoz"
+            "otlet terem"
+        ;
+    }
+}
+
+@media (max-width: 600px) {
+    .racs {
+        grid-template-columns: 1fr;
+
+        grid-template-areas:
+            "foto""
+            "ido" 
+            "eszkoz"
+            "otlet" 
+            "terem"
+        ;
+    }
+}

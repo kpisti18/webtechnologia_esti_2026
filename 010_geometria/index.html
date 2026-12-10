@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="hu">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Geometriai kalkulátor</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="shortcut icon" href="../002_mozi/minta.png" type="image/x-icon">
+</head>
+
+<body>
+  <main>
+    <h1>Geometriai kalkulátor</h1>
+    <p>Add meg a méreteket centiméterben!</p>
+    <div class="racs">
+      <section>
+        <h2>Négyzet</h2>
+        <label>a oldal (cm)</label>
+        <input type="number" step="any" value="5" id="negyzetBe">
+        <button type="button" id="negyzetGomb">Számítás</button>
+        <output id="negyzetKi">Kerület és terület</output>
+      </section>
+      <section>
+        <h2>Kör</h2>
+        <label>r sugár (cm)</label>
+        <input type="number" step="any" value="3">
+        <button type="button">Számítás</button>
+        <output>Kerület és terület</output>
+      </section>
+      <section>
+        <h2>Téglalap</h2>
+        <label>a oldal (cm)</label>
+        <input type="number" step="any" value="3">
+        <label>b oldal (cm)</label>
+        <input type="number" step="any" value="4">
+        <button type="button">Számítás</button>
+        <output class="proba"></output>
+        <output>Kerület és terület</output>
+        <p>Sikeres próbák száma: <span>0</span></p>
+      </section>
+    </div>
+  </main>
+</body>
+
+</html>
